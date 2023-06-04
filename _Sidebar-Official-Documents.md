@@ -1,7 +1,7 @@
 ### Table of Contents:
 1. [Oracle Sql](#Oracle_Sql)
-2. [Live Sql](#Live_Sql)
-3. 
+2. [Chat Gpt](#Chat_Gpt)
+3. [Live Sql](#Live_Sql)
 
 # Oracle_Sql
 [Official Documents](https://docs.oracle.com/cd/E57425_01/121/SQLRF/toc.htm)
