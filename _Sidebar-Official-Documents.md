@@ -7,7 +7,7 @@
 [Official Documents](https://docs.oracle.com/cd/E57425_01/121/SQLRF/toc.htm)
 
 # Chat_Gpt
-[Chat Gpt]https://chat.openai.com/
+[Chat Gpt](https://chat.openai.com/)
 
 # Live_Sql
-[Live Sql]https://livesql.oracle.com/apex/f?p=590:1000
+[Live Sql](https://livesql.oracle.com/apex/f?p=590:1000)
